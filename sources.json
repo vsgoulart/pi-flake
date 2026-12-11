@@ -1,18 +1,18 @@
 {
-  "version": "1.9.0",
-  "tag": "v1.9.0",
+  "version": "1.9.1",
+  "tag": "v1.9.1",
   "assets": {
     "aarch64-darwin": {
-      "url": "https://github.com/earendil-works/pi/releases/download/v1.9.0/pi-darwin-arm64.tar.gz",
-      "hash": "sha256-RPfhLFarLkRAFN/BrFNWvgdPA11YHaKzCFFCFqotOLk="
+      "url": "https://github.com/earendil-works/pi/releases/download/v1.9.1/pi-darwin-arm64.tar.gz",
+      "hash": "sha256-WDud+wxnbpc3lh2ZLOWxa/Nk02ULejE/ygI9fPBSkzk="
     },
     "x86_64-linux": {
-      "url": "https://github.com/earendil-works/pi/releases/download/v1.9.0/pi-linux-x64.tar.gz",
-      "hash": "sha256-/QImvwwdEd4z15FdYfq8BvBsBUnppfLU2TZjagKT6EI="
+      "url": "https://github.com/earendil-works/pi/releases/download/v1.9.1/pi-linux-x64.tar.gz",
+      "hash": "sha256-FOyJigH20LerWnzk+Rcno09kOtQGG/HaM73zuaCyQqA="
     },
     "aarch64-linux": {
-      "url": "https://github.com/earendil-works/pi/releases/download/v1.9.0/pi-linux-arm64.tar.gz",
-      "hash": "sha256-42COgo2s368OAvX+zhAs5xoRZZAn8sjJAoGGhN4eJ60="
+      "url": "https://github.com/earendil-works/pi/releases/download/v1.9.1/pi-linux-arm64.tar.gz",
+      "hash": "sha256-t0ai8rLwux1sYhmuNwwjuRFwszZSQj1vE4/OcD8A8iU="
     }
   }
 }
